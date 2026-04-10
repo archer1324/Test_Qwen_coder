@@ -1,0 +1,23 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0
+pillow>=9.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# SAM (Segment Anything)
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# Optional: Cutie tracking (install separately)
+# git clone https://github.com/hkchengrex/Cutie.git
+# cd Cutie && pip install -e .
+
+# Training dependencies
+accelerate>=0.24.0
+deepspeed>=0.12.0  # For ZeRO optimization
+
+# Development
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
